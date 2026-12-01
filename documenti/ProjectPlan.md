@@ -1,1 +1,170 @@
+# Project Plan: InvestigativeSystem
 
+- **Nome del Progetto:** InvestigativeSystem
+- **Corso:** Ingegneria del Software - A.A. 2026/2027
+- **Docenti:** Prof. Angelo Gargantini, Dott.ssa Silvia Bonfanti
+- **Repository GitHub:** `https://github.com/Semez23/InvestigativeSystem`
+
+---
+
+### Tabella delle Versioni del Documento
+
+| Versione | Data | Autori | Note / Modifiche |
+| :--- | :--- | :--- | :--- |
+| **0.1.0** | 27/11/2026 | Filippo Mecca, Simone Bertocchi, Fabio Pezzoli, Ali Ammerti | Stesura iniziale completa del documento (sezioni 1-13) e assegnazione dei ruoli |
+
+---
+
+## 1. Introduction (Introduzione)
+
+- **Scopo del documento:** Il presente Project Plan definisce l'organizzazione del team, la pianificazione temporale, le metodologie di sviluppo, la gestione dei rischi e le risorse necessarie per la realizzazione della piattaforma software *InvestigativeSystem*.
+- **Obiettivi del sistema:** Realizzare un'applicazione desktop in Java pensata per un reparto investigativo che gestisce casi di omicidio e indagini complesse. Il sistema consentirà agli operatori di:
+  - Gestire l'anagrafica e lo stato dei **Casi investigativi** (es. *Aperto*, *In Corso*, *Sospeso*, *Chiuso/Archiviato*).
+  - Tracciare le **Persone coinvolte** nel caso, distinguendo i rispettivi ruoli (sospettati, ricercati, testimoni, vittime, investigatori).
+  - Archiviare e monitorare **Prove e Reperti** fisici o digitali, mantenendo traccia della relativa catena di custodia.
+  - Registrare i risultati delle **Analisi della Scientifica** (impronte digitali, profili DNA, analisi balistiche, referti tossicologici) associati ai reperti.
+  - Formulare e collegare diverse **Ipotesi e ricostruzioni investigative** collegate agli indizi.
+  - Creare **collegamenti trasversali** tra casi simili (es. modus operandi condiviso), persone e prove.
+- **Ambito (Scope):** L'applicazione include la logica di dominio completa, la persistenza locale tramite database embedded e un'interfaccia grafica desktop realizzata in **JavaFX (FXML)** secondo il pattern architetturale Model-View-Controller (MVC). Non sono previsti collegamenti a banche dati esterne in rete o sistemi governativi reali.
+
+---
+
+## 2. Process Model (Modello di Processo)
+
+- **Modello adottato:** Ciclo di vita **Iterativo e Incrementale** (ispirato ad Agile/Scrum).
+- **Articolazione delle iterazioni:** Il lavoro è suddiviso in 4 principali Sprint:
+  - **Sprint 1:** Analisi dei requisiti, stesura del Project Plan, apertura dell'issue di approvazione su GitHub e modellazione UML preliminare (Use Case e Class Diagram).
+  - **Sprint 2:** Definizione dell'architettura software, setup dei progetti Maven su Eclipse, generazione dello scheletro delle classi Java da StarUML e progettazione del database embedded.
+  - **Sprint 3:** Sviluppo incrementale del Model e della Business Logic Java (Gestione Casi, Persone, Reperti, Analisi Scientifica, Ipotesi e Collegamenti) e implementazione dello strato di persistenza.
+  - **Sprint 4:** Progettazione delle schermate grafiche FXML (Scene Builder), implementazione dei Controller JavaFX, scrittura dei test di unità (JUnit 5), refactoring, misurazione metriche e documentazione finale.
+
+---
+
+## 3. Organization of the Project (Organizzazione del Progetto)
+
+- **Composizione del Team:** Filippo Mecca, Simone Bertocchi, Fabio Pezzoli, Ali Ammerti.
+- **Struttura Organizzativa:** Team cooperativo con responsabilità distribuite; tutti i membri partecipano attivamente all'analisi, alla modellazione UML, allo sviluppo Java e alle code review, pur coordinandosi su moduli applicativi specifici per garantire una chiara tracciabilità dei commit su GitHub.
+- **Ruoli ed Assegnazione Responsabilità:**
+  - **Filippo Mecca:** *Project Manager & Core Business Logic Lead* (Coordinamento generale del team, gestione delle GitHub Issues, ciclo di vita del progetto, modellazione State Machine e logica di gestione dei Casi investigativi).
+  - **Simone Bertocchi:** *Forensics & Behavioral Design Lead* (Gestione del modulo Prove, Reperti, Catena di custodia, Analisi della Scientifica e Ipotesi investigative; applicazione dei pattern creazionali e comportamentali).
+  - **Fabio Pezzoli:** *Persistence, Architecture & QA Lead* (Class Diagram su StarUML, configurazione H2 Database embedded, sviluppo DAO/Repository, suite di test JUnit 5 e analisi copertura del codice).
+  - **Ali Ammerti:** *UI/UX & Integration Lead* (Progettazione interfacce desktop JavaFX/FXML con Scene Builder, implementazione dei Controller, gestione dipendenze Maven e integrazione dei moduli).
+
+---
+
+## 4. Standards, Guidelines, Procedures (Standard e Linee Guida)
+
+- **Ambiente di Sviluppo (IDE):** Eclipse IDE.
+- **Linguaggio e Framework:** Java (JDK 17/21 LTS) con framework grafico **JavaFX** organizzato secondo il pattern Model-View-Controller (MVC).
+- **Gestione Dipendenze:** Apache Maven tramite file `pom.xml` (inclusione di moduli JavaFX, driver H2 per il database embedded, Log4j per il logging delle operazioni investigative e JUnit 5 per il testing).
+- **Gestione del Codice e Collaborazione:**
+  - Piattaforma GitHub con repository condiviso con i docenti (`garganti` e `silviabonfanti`).
+  - Uso di **branch dedicati** per singola funzionalità o documento (es. `feature/reperti`, `docs/project-plan`).
+  - **Pull Request** con **Code Review** obbligatorio da parte di un altro membro del team prima del merge sul branch principale (`main`).
+  - Tracciamento dei task mediante GitHub Issues e GitHub Projects (Kanban Board).
+  - Configurazione rigorosa del file `.gitignore` per escludere file compilati (`.class`, cartella `target/`), **mantenendo tracciati** i file di configurazione Eclipse (`.project`, `.classpath`).
+- **Strumenti UML:** StarUML v5 per tutti i diagrammi richiesti dal corso.
+- **Convenzioni di Codice:** Naming convention standard Java (CamelCase), commenti Javadoc sulle classi principali, applicazione dei principi di information hiding (modificatori di visibilità) e assenza assoluta di percorsi di file assoluti nel codice.
+
+---
+
+## 5. Management Activities (Attività di Gestione)
+
+- **Incontri di Allineamento:** Briefing settimanali (online/in presenza) per la verifica dell'avanzamento dei lavori e la risoluzione di eventuali blocchi tecnici.
+- **Monitoraggio:** Ogni funzionalità, task o bug è associato a una Issue su GitHub e tracciato sulla Project Board.
+- **Verifica del Contributo:** Monitoraggio costante dei commit, dei branch e delle Pull Request su GitHub per garantire un apporto equo e verificabile da parte di tutti i membri.
+
+---
+
+## 6. Risks Potential (Analisi dei Rischi)
+
+| Rischio | Probabilità | Impatto | Strategia di Mitigazione |
+| :--- | :--- | :--- | :--- |
+| **Complessità delle relazioni incrociate (casi/prove/persone)** | Media | Alto | Modellazione accurata del Class Diagram e dello schema relazionale prima di avviare l'implementazione del codice. |
+| **Conflitti di merge su GitHub** | Media | Medio | Suddivisione netta del codice in package/moduli distinti e uso costante di feature branch e Pull Request. |
+| **Poco tempo dedicato alla modellazione UML** | Media | Alto | Pianificazione rigida: vincolare la prima fase di ogni iterazione alla progettazione strutturata su StarUML v5. |
+| **Problemi di compatibilità dell'ambiente Eclipse/Maven** | Bassa | Alto | Uso esclusivo di percorsi relativi, database H2 embedded e verifica periodica del workspace. |
+| **Sovrapposizione con altri esami universitari** | Media | Medio | Distribuzione anticipata del carico di lavoro su base settimanale con margini di sicurezza prima delle scadenze. |
+
+---
+
+## 7. Staffing (Personale ed Allocazione Ore)
+
+- **Carico di lavoro stimato:** 35-40 ore a persona (totale team di 4 persone: circa 140-160 ore complessive).
+- **Matrice / Allocazione Attività:**
+  - **Requisiti e Project Plan:** Partecipazione paritetica e congiunta di tutti i membri.
+  - **Modellazione UML:** Modelli distribuiti e assegnati in base alle aree di competenza.
+  - **Sviluppo Backend Core & Casi:** Filippo Mecca
+  - **Modulo Scientifica, Reperti & Ipotesi:** Simone Bertocchi
+  - **Database Embedded H2 & Test JUnit:** Fabio Pezzoli
+  - **Frontend JavaFX & Controller:** Ali Ammerti
+
+---
+
+## 8. Methods and Techniques (Metodi e Tecniche)
+
+- **Ingegneria dei Requisiti:** Specifica formale dei requisiti funzionali e non funzionali secondo lo standard **IEEE 830**, con scenari dettagliati per ogni caso d'uso primario.
+- **Modellazione UML (Model-Driven Engineering):** Progettazione orientata agli oggetti tramite **StarUML v5**:
+  - *Diagrammi strutturali:* Class Diagram (con generazione iniziale dello scheletro Java), Component e Package Diagram (per verificare l'assenza di dipendenze cicliche).
+  - *Diagrammi comportamentali:* Use Case Diagram, State Machine Diagram (ciclo di vita del Caso investigativo e transizioni di stato dei Reperti), Sequence Diagram e Activity Diagram per i flussi operativi.
+- **Design Pattern GOF Applicati:**
+  - **Observer Pattern:** Per la notifica automatica agli investigatori assegnati quando un nuovo reperto o referto scientifico viene associato al caso.
+  - **Factory Method Pattern:** Per istanziare in modo dinamico e flessibile le differenti tipologie di prove e analisi scientifiche (es. DNA, Balistica, Impronte).
+  - **State Pattern:** Per gestire in modo modulare gli stati di un caso investigativo (*Aperto*, *In Corso*, *Sospeso*, *Chiuso*), delegando i comportamenti a classi dedicate.
+- **Software Architecture:** Architettura desktop modulare basata sul pattern **Model-View-Controller (MVC)**:
+  - **View:** Interfaccia grafica dichiarativa definita in file **FXML** (tramite Scene Builder) e stilata con CSS.
+  - **Controller:** Classi Java per la gestione degli eventi utente, validazione preliminare dell'input e chiamata ai servizi di dominio.
+  - **Model:** Logica di business, entità (`CasoInvestigativo`, `Persona`, `Reperto`, `AnalisiScientifica`) e persistenza su database H2, disaccoppiata dalla grafica.
+- **Testing & Quality Assurance:**
+  - Unit Testing sistematico con **JUnit 5** per la logica di dominio e i casi limite.
+  - Misurazione della copertura del codice (*Code Coverage*) tramite strumenti dedicati.
+
+---
+
+## 9. Quality Assurance (Garanzia della Qualità)
+
+- **Revisione del codice:** Nessun codice o documento viene unito al branch principale senza Pull Request e Code Review formale da parte di un compagno di team.
+- **Qualità del Codice:** Rispetto rigoroso delle naming convention standard Java, commenti Javadoc e adozione dei principi di information hiding.
+- **Verifica e Test:** Esecuzione regolare dei test JUnit per garantire la stabilità della logica di business e la correttezza delle query sul database embedded.
+
+---
+
+## 10. Resources (Risorse)
+
+- **Hardware/Software:** PC dei componenti del team dotati di Eclipse IDE e StarUML v5.
+- **Database:** H2 Database embedded (gestito localmente via Maven senza server esterni).
+- **Framework GUI:** JavaFX (OpenJFX) con Scene Builder per la composizione dei file FXML.
+- **Librerie di terze parti:** Apache Log4j (per il logging), JUnit 5 (per i test di unità).
+
+---
+
+## 11. Budget and Schedule (Tempistiche e Pianificazione)
+
+| Periodo | Attività Principali |
+| :--- | :--- |
+| **Settimana 1-2** | Definizione Requisiti, stesura del Project Plan e invio Issue di approvazione su GitHub. |
+| **Settimana 3-4** | Creazione diagrammi UML su StarUML (Use Case, Class, State Machine, Sequence, Activity). |
+| **Settimana 5-6** | Setup Eclipse/Maven, generazione scheletro classi, implementazione database H2 (`INV_db`). |
+| **Settimana 7-8** | Sviluppo completo della Business Logic (`INV_core` e `INV_forensics`) e applicazione dei Design Pattern. |
+| **Settimana 9** | Progettazione viste FXML e implementazione dei Controller JavaFX (`INV_gui`). |
+| **Settimana 10** | Scrittura test JUnit, analisi metriche e attività di refactoring. |
+| **Settimana 11** | Finalizzazione della Relazione Unica in PDF, verifica del repository e preparazione demo. |
+
+---
+
+## 12. Changes (Gestione delle Modifiche)
+
+- Qualsiasi modifica ai requisiti o all'architettura concordata durante lo sviluppo verrà formalizzata aggiornando la documentazione.
+- Le modifiche verranno tracciate aprendo una Issue dedicata su GitHub e gestite tramite branch e Pull Request dedicate.
+
+---
+
+## 13. Delivery (Consegna e Deployment)
+
+- **Tempistiche obbligatorie:**
+  - **Project Plan:** Consegnato almeno 1 mese prima dell'esame mediante apertura di una Issue su GitHub assegnata al Prof. Gargantini.
+  - **Progetto e Documentazione Finale:** Completati e caricati su GitHub almeno 5 giorni prima della presentazione orale.
+- **Struttura del Repository:**
+  - `/documenti`: Relazione finale in PDF, diagrammi UML StarUML (`.mdj`).
+  - `/codice`: Progetti Eclipse / Maven modulari (`INV_core`, `INV_forensics`, `INV_db`, `INV_gui`), completi di file `.project`, `pom.xml`, sorgenti `src/` e test `src/test/`.
+- **Modalità di Presentazione:** Demo dal vivo dell'applicativo in esecuzione da Eclipse e presentazione tramite slide basate sul template ufficiale del corso.
