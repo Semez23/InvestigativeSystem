@@ -11,7 +11,9 @@
 
 | Versione | Data | Autori | Note / Modifiche |
 | :--- | :--- | :--- | :--- |
-| **0.1.0** | 27/11/2026 | Filippo Mecca, Simone Bertocchi, Fabio Pezzoli, Ali Ammerti | Stesura iniziale completa del documento (sezioni 1-13) e assegnazione dei ruoli |
+| **0.1.0** | 1/12/2026 | Filippo Mecca | Stesura iniziale completa del documento (sezioni) e assegnazione dei ruoli |
+| **0.2.0** | 1/12/2026 | Filippo Mecca | Definizione del modello. Modificato da "modello ispirato ad Agile/Scrum" a "processo Iterativo-Incrementale" |
+
 
 ---
 
@@ -31,12 +33,41 @@
 
 ## 2. Process Model (Modello di Processo)
 
-- **Modello adottato:** Ciclo di vita **Iterativo e Incrementale** (ispirato ad Agile/Scrum).
-- **Articolazione delle iterazioni:** Il lavoro è suddiviso in 4 principali Sprint:
-  - **Sprint 1:** Analisi dei requisiti, stesura del Project Plan, apertura dell'issue di approvazione su GitHub e modellazione UML preliminare (Use Case e Class Diagram).
-  - **Sprint 2:** Definizione dell'architettura software, setup dei progetti Maven su Eclipse, generazione dello scheletro delle classi Java da StarUML e progettazione del database embedded.
-  - **Sprint 3:** Sviluppo incrementale del Model e della Business Logic Java (Gestione Casi, Persone, Reperti, Analisi Scientifica, Ipotesi e Collegamenti) e implementazione dello strato di persistenza.
-  - **Sprint 4:** Progettazione delle schermate grafiche FXML (Scene Builder), implementazione dei Controller JavaFX, scrittura dei test di unità (JUnit 5), refactoring, misurazione metriche e documentazione finale.
+### Modello adottato e motivazione
+
+Per lo sviluppo di *InvestigativeSystem* si adotta un **modello iterativo-incrementale**, preceduto da una fase di pianificazione e progettazione generale.
+
+La scelta è motivata dalle dimensioni contenute del team, dalla possibilità di suddividere il sistema in incrementi funzionali e dalla necessità di individuare tempestivamente eventuali problematiche progettuali e implementative.
+
+Tale approccio consente di ottenere versioni progressivamente più complete del software, verificando i risultati intermedi e adattando lo sviluppo alle eventuali modifiche dei requisiti.
+
+### Articolazione del processo
+
+- **Fase preliminare:** stesura e approvazione del Project Plan, analisi generale dei requisiti, modellazione UML preliminare, definizione dell'architettura e configurazione dell'ambiente di sviluppo.
+- **Incremento 1:** gestione dei casi investigativi e delle persone coinvolte.
+- **Incremento 2:** gestione dei reperti, della catena di custodia e delle analisi scientifiche.
+- **Incremento 3:** gestione delle ipotesi investigative e dei collegamenti trasversali.
+- **Fase conclusiva:** testing complessivo, analisi della qualità del codice, eventuale refactoring, revisione della documentazione e preparazione della consegna.
+
+Ogni incremento comprende l'analisi di dettaglio dei requisiti, la progettazione, l'implementazione della logica applicativa, della persistenza e dell'interfaccia grafica, il testing e l'aggiornamento della documentazione.
+
+All'inizio di ogni incremento il team concorda gli obiettivi e distribuisce le attività attraverso GitHub Issues. Al termine vengono verificati i risultati, revisionati gli artefatti e pianificate le attività successive.
+
+### Milestones
+
+| ID | Pietra miliare | Criterio di verifica |
+|---|---|---|
+| M1 | Completamento della fase preliminare | Project Plan approvato e progettazione generale revisionata. |
+| M2 | Completamento dell'incremento 1 | Gestione dei casi e delle persone funzionante e testata. |
+| M3 | Completamento dell'incremento 2 | Gestione dei reperti e delle analisi integrata e testata. |
+| M4 | Completamento dell'incremento 3 | Tutte le funzionalità previste implementate, integrate e testate. |
+| M5 | Completamento del progetto | Verifica finale del software e della documentazione richiesta. |
+
+### Percorso critico
+
+Le principali dipendenze individuate riguardano il completamento della progettazione generale, la realizzazione degli incrementi funzionali e le verifiche conclusive.
+
+Il percorso critico sarà determinato sulla base delle dipendenze e delle durate delle attività, definite nella sezione relativa alla pianificazione temporale.
 
 ---
 
