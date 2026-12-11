@@ -13,6 +13,8 @@
 | :--- | :--- | :--- | :--- |
 | **0.1.0** | 1/12/2026 | Filippo Mecca | Stesura iniziale completa del documento (sezioni) e assegnazione dei ruoli |
 | **0.2.0** | 1/12/2026 | Filippo Mecca | Definizione del modello. Modificato da "modello ispirato ad Agile/Scrum" a "processo Iterativo-Incrementale" |
+| **0.3.0** | 11/12/2026 | Filippo Mecca | Struttura organizzativa del Team ispirata alla "Squadra Agile" |
+
 
 
 ---
@@ -71,17 +73,48 @@ Il percorso critico sarà determinato sulla base delle dipendenze e delle durate
 
 ---
 
-## 3. Organization of the Project (Organizzazione del Progetto)
+## 3. Organization of the Project (Organizzazione del progetto)
 
-- **Composizione del Team:** Filippo Mecca, Simone Bertocchi, Fabio Pezzoli, Ali Ammerti.
-- **Struttura Organizzativa:** Team cooperativo con responsabilità distribuite; tutti i membri partecipano attivamente all'analisi, alla modellazione UML, allo sviluppo Java e alle code review, pur coordinandosi su moduli applicativi specifici per garantire una chiara tracciabilità dei commit su GitHub.
-- **Ruoli ed Assegnazione Responsabilità:**
-  - **Filippo Mecca:** *Project Manager & Core Business Logic Lead* (Coordinamento generale del team, gestione delle GitHub Issues, ciclo di vita del progetto, modellazione State Machine e logica di gestione dei Casi investigativi).
-  - **Simone Bertocchi:** *Forensics & Behavioral Design Lead* (Gestione del modulo Prove, Reperti, Catena di custodia, Analisi della Scientifica e Ipotesi investigative; applicazione dei pattern creazionali e comportamentali).
-  - **Fabio Pezzoli:** *Persistence, Architecture & QA Lead* (Class Diagram su StarUML, configurazione H2 Database embedded, sviluppo DAO/Repository, suite di test JUnit 5 e analisi copertura del codice).
-  - **Ali Ammerti:** *UI/UX & Integration Lead* (Progettazione interfacce desktop JavaFX/FXML con Scene Builder, implementazione dei Controller, gestione dipendenze Maven e integrazione dei moduli).
+### Struttura organizzativa
 
----
+Il team è composto da quattro membri e adotta una struttura organizzativa ispirata alla **Squadra Agile**, coerentemente con il modello di sviluppo iterativo-incrementale scelto.
+
+L'organizzazione è caratterizzata da collaborazione, comunicazione diretta tra i membri, autodisciplina e assenza di una gerarchia rigida.
+
+Tutti i membri partecipano alle attività di analisi dei requisiti, modellazione UML, implementazione, testing e revisione del codice.
+
+### Ruoli e responsabilità
+
+In considerazione delle dimensioni del team, ciascun membro ricopre più ruoli, al fine di velocizzare le tempistiche di progetto. 
+
+| Membro | Ruolo | Responsabilità |
+|---|---|---|
+| Filippo Mecca| Project Manager e sviluppatore | Coordinamento del progetto, monitoraggio delle scadenze, gestione delle attività e sviluppo della logica dei casi investigativi. |
+| Simone Bertocchi | Sviluppatore | Gestione dei reperti, della catena di custodia, delle analisi scientifiche e delle ipotesi investigative. |
+| Fabio Pezzoli | Progettista, sviluppatore e tester | Modellazione delle classi, architettura, persistenza dei dati e coordinamento del testing e della qualità. |
+| Ali Ammerti | Progettista e sviluppatore | Progettazione dell'interfaccia grafica, configurazione del progetto e integrazione dei componenti applicativi. |
+
+Le responsabilità principali rimangono invariate durante gli incrementi, garantendo continuità nello sviluppo dei componenti assegnati. I membri collaborano e si supportano reciprocamente.
+
+Il Project Manager partecipa allo sviluppo e svolge una funzione di coordinamento. Le decisioni progettuali vengono condivise all'interno del team.
+
+La verifica degli artefatti e del codice avviene mediante revisione reciproca, garantendo, per quanto possibile, la separazione tra sviluppo e verifica.
+
+### Coordinamento e comunicazione
+
+Il team si riunisce indicativamente una volta alla settimana per pianificare le attività, verificare lo stato di avanzamento e affrontare eventuali problematiche.
+
+La comunicazione avviene attraverso WhatsApp, Microsoft Teams e incontri in presenza. GitHub viene utilizzato per la gestione delle attività, la condivisione degli artefatti e la tracciabilità dei contributi individuali.
+
+### Rapporti con organizzazioni e utenti
+
+Il progetto è sviluppato nell'ambito dell'insegnamento di Ingegneria del Software dell'Università degli Studi di Bergamo.
+
+Il contesto investigativo viene simulato mediante scenari fittizi e informazioni ricavate da fonti pubbliche. Le esigenze degli utilizzatori vengono individuate durante l'analisi dei requisiti e riesaminate al termine di ciascun incremento.
+
+### Formazione
+
+Il team prevede attività di approfondimento delle metodologie, delle tecnologie e degli strumenti adottati attraverso il materiale didattico, la documentazione tecnica e la condivisione delle conoscenze tra i membri.
 
 ## 4. Standards, Guidelines, Procedures (Standard e Linee Guida)
 
