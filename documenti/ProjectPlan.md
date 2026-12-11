@@ -116,21 +116,38 @@ Il contesto investigativo viene simulato mediante scenari fittizi e informazioni
 
 Il team prevede attività di approfondimento delle metodologie, delle tecnologie e degli strumenti adottati attraverso il materiale didattico, la documentazione tecnica e la condivisione delle conoscenze tra i membri.
 
-## 4. Standards, Guidelines, Procedures (Standard e Linee Guida)
+## 4. Standards, Guidelines, Procedures (Standard, linee guida e procedure)
 
-- **Ambiente di Sviluppo (IDE):** Eclipse IDE.
-- **Linguaggio e Framework:** Java (JDK 17/21 LTS) con framework grafico **JavaFX** organizzato secondo il pattern Model-View-Controller (MVC).
-- **Gestione Dipendenze:** Apache Maven tramite file `pom.xml` (inclusione di moduli JavaFX, driver H2 per il database embedded, Log4j per il logging delle operazioni investigative e JUnit 5 per il testing).
-- **Gestione del Codice e Collaborazione:**
-  - Piattaforma GitHub con repository condiviso con i docenti (`garganti` e `silviabonfanti`).
-  - Uso di **branch dedicati** per singola funzionalità o documento (es. `feature/reperti`, `docs/project-plan`).
-  - **Pull Request** con **Code Review** obbligatorio da parte di un altro membro del team prima del merge sul branch principale (`main`).
-  - Tracciamento dei task mediante GitHub Issues e GitHub Projects (Kanban Board).
-  - Configurazione rigorosa del file `.gitignore` per escludere file compilati (`.class`, cartella `target/`), **mantenendo tracciati** i file di configurazione Eclipse (`.project`, `.classpath`).
-- **Strumenti UML:** StarUML v5 per tutti i diagrammi richiesti dal corso.
-- **Convenzioni di Codice:** Naming convention standard Java (CamelCase), commenti Javadoc sulle classi principali, applicazione dei principi di information hiding (modificatori di visibilità) e assenza assoluta di percorsi di file assoluti nel codice.
+### Standard di programmazione e modellazione
 
----
+Per lo sviluppo del software si adottano le convenzioni di programmazione Java definite da Oracle, con particolare attenzione alla denominazione delle classi, dei metodi e delle variabili, alla leggibilità del codice e all'utilizzo di commenti Javadoc per le classi e i metodi principali.
+
+Per la modellazione del sistema si adotta la notazione UML, garantendo la coerenza tra requisiti, diagrammi e implementazione.
+
+Il codice non deve contenere riferimenti assoluti a percorsi locali, al fine di garantire la portabilità del progetto.
+
+### Procedure di collaborazione e gestione della configurazione
+
+Il team utilizza un repository GitHub condiviso con i docenti (`garganti` e `silviabonfanti`).
+
+Si adottano le seguenti procedure:
+
+- Utilizzo di GitHub Issues per la definizione e l'assegnazione delle attività.
+- Utilizzo di GitHub Projects per il monitoraggio dello stato delle attività.
+- Creazione di branch dedicati alle funzionalità e alle modifiche della documentazione.
+- Utilizzo di messaggi di commit sintetici e descrittivi delle modifiche apportate.
+- Integrazione delle modifiche nel branch principale (`main`) mediante Pull Request, previa revisione da parte di almeno un altro membro del team.
+- Configurazione del file `.gitignore` per escludere i file generati dalla compilazione, mantenendo nel repository i file necessari alla configurazione del progetto, inclusi `.project` e `.classpath`.
+
+### Gestione della documentazione
+
+La documentazione viene prodotta progressivamente in formato Markdown e versionata mediante GitHub.
+
+I documenti e i diagrammi UML vengono aggiornati contestualmente alle modifiche dei requisiti, della progettazione e dell'implementazione.
+
+Al termine di ciascun incremento, il team verifica la correttezza, la completezza, la chiarezza e la coerenza della documentazione rispetto allo stato del software.
+
+La documentazione definitiva viene revisionata collegialmente e consegnata secondo le modalità e le scadenze stabilite dal docente.
 
 ## 5. Management Activities (Attività di Gestione)
 
