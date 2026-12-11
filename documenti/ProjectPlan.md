@@ -134,7 +134,6 @@ Il team utilizza un repository GitHub condiviso con i docenti (`garganti` e `sil
 Si adottano le seguenti procedure:
 
 - Utilizzo di GitHub Issues per la definizione e l'assegnazione delle attività.
-- Utilizzo di GitHub Projects per il monitoraggio dello stato delle attività.
 - Creazione di branch dedicati alle funzionalità e alle modifiche della documentazione.
 - Utilizzo di messaggi di commit sintetici e descrittivi delle modifiche apportate.
 - Integrazione delle modifiche nel branch principale (`main`) mediante Pull Request, previa revisione da parte di almeno un altro membro del team.
