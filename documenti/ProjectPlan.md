@@ -14,6 +14,7 @@
 | **0.1.0** | 1/12/2026 | Filippo Mecca | Stesura iniziale completa del documento (sezioni) e assegnazione dei ruoli |
 | **0.2.0** | 1/12/2026 | Filippo Mecca | Definizione del modello. Modificato da "modello ispirato ad Agile/Scrum" a "processo Iterativo-Incrementale" |
 | **0.3.0** | 11/12/2026 | Filippo Mecca | Struttura organizzativa del Team ispirata alla "Squadra Agile" |
+| **0.4.0** | 11/12/2026 | Filippo Mecca | Stesura delle linee guide e procedure da eseguire |
 
 
 
