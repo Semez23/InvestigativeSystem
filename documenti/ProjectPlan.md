@@ -17,6 +17,7 @@
 | **0.4.0** | 11/12/2026 | Filippo Mecca | Stesura delle linee guide e procedure da eseguire |
 | **0.5.0** | 15/12/2026 | Filippo Mecca | Definizione delle attività di gestione |
 | **0.6.0** | 15/12/2026 | Filippo Mecca | Definizione dei Rischi e misure di contenimento |
+| **0.7.0** | 15/12/2026 | Filippo Mecca | Staffing |
 
 
 
@@ -180,16 +181,24 @@ Durante lo sviluppo di *InvestigativeSystem* vengono identificati i potenziali r
 I rischi vengono riesaminati durante gli incontri periodici del team e, qualora necessario, vengono adottate misure correttive e aggiornate le attività pianificate.
 ---
 
-## 7. Staffing (Personale ed Allocazione Ore)
+## 7. Staffing (Personale)
 
-- **Carico di lavoro stimato:** 35-40 ore a persona (totale team di 4 persone: circa 140-160 ore complessive).
-- **Matrice / Allocazione Attività:**
-  - **Requisiti e Project Plan:** Partecipazione paritetica e congiunta di tutti i membri.
-  - **Modellazione UML:** Modelli distribuiti e assegnati in base alle aree di competenza.
-  - **Sviluppo Backend Core & Casi:** Filippo Mecca
-  - **Modulo Scientifica, Reperti & Ipotesi:** Simone Bertocchi
-  - **Database Embedded H2 & Test JUnit:** Fabio Pezzoli
-  - **Frontend JavaFX & Controller:** Ali Ammerti
+Il progetto viene svolto dai quattro membri del team, coinvolti dalla fase preliminare fino alla consegna finale, secondo i ruoli e le responsabilità definiti nella sezione 3.
+
+Le competenze richieste durante lo svolgimento del progetto riguardano:
+
+- Gestione e pianificazione del progetto.
+- Ingegneria dei requisiti.
+- Modellazione UML, architettura e progettazione del software.
+- Programmazione Java, sviluppo di interfacce grafiche e gestione della persistenza.
+- Gestione della configurazione e delle versioni.
+- Testing e valutazione della qualità del software.
+
+Tutti i membri partecipano alle diverse attività previste dal modello iterativo-incrementale, contribuendo principalmente secondo le responsabilità assegnate e fornendo supporto reciproco.
+
+Non è previsto il coinvolgimento di personale esterno.
+
+La distribuzione temporale delle attività e il relativo impegno in ore vengono definiti nella sezione 11 – Budget and Schedule.
 
 ---
 
