@@ -19,7 +19,8 @@
 | **0.6.0** | 15/12/2026 | Filippo Mecca | Definizione dei Rischi e misure di contenimento |
 | **0.7.0** | 15/12/2026 | Filippo Mecca | Staffing |
 | **0.8.0** | 15/12/2026 | Filippo Mecca | Definizione metodi e tecniche |
-| **0.9.0** | 15/12/2026 | Filippo Mecca | Garanzia della qualità del progetto|
+| **0.9.0** | 15/12/2026 | Filippo Mecca | Garanzia della qualità del progetto |
+| **0.10.0** | 15/12/2026 | Filippo Mecca | Definizione delle risorse | 
 
 
 
@@ -279,11 +280,29 @@ I risultati significativi delle attività di testing, analisi della qualità e r
 
 ## 10. Resources (Risorse)
 
-- **Hardware/Software:** PC dei componenti del team dotati di Eclipse IDE e StarUML v5.
-- **Database:** H2 Database embedded (gestito localmente via Maven senza server esterni).
-- **Framework GUI:** JavaFX (OpenJFX) con Scene Builder per la composizione dei file FXML.
-- **Librerie di terze parti:** Apache Log4j (per il logging), JUnit 5 (per i test di unità).
+### Risorse hardware
 
+Per lo sviluppo e il testing del software vengono utilizzati i computer personali dei quattro membri del team, dotati delle risorse di elaborazione, memoria e archiviazione necessarie allo svolgimento delle attività.
+
+Non è previsto l'utilizzo di server dedicati o di infrastrutture informatiche aggiuntive.
+
+### Risorse software
+
+Vengono utilizzati gli strumenti e le tecnologie definiti nelle sezioni 8 e 9, necessari per le attività di modellazione, progettazione, implementazione, testing e analisi della qualità.
+
+Per la gestione della configurazione e la collaborazione vengono utilizzati Git e GitHub. La comunicazione tra i membri avviene mediante WhatsApp, Microsoft Teams e incontri in presenza.
+
+### Risorse formative e informative
+
+Il team utilizza il materiale didattico del corso, la documentazione tecnica ufficiale degli strumenti adottati e fonti pubbliche relative al dominio investigativo.
+
+### Risorse umane
+
+I quattro membri del team partecipano alle attività previste durante l'intera durata del progetto, secondo i ruoli e le responsabilità definiti nella sezione 3 e le competenze indicate nella sezione 7.
+
+### Disponibilità delle risorse
+
+La disponibilità e la corretta configurazione degli strumenti necessari vengono verificate durante la fase preliminare e, ove necessario, prima dell'inizio delle attività dei singoli incrementi.
 ---
 
 ## 11. Budget and Schedule (Tempistiche e Pianificazione)
