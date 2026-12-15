@@ -18,7 +18,8 @@
 | **0.5.0** | 15/12/2026 | Filippo Mecca | Definizione delle attività di gestione |
 | **0.6.0** | 15/12/2026 | Filippo Mecca | Definizione dei Rischi e misure di contenimento |
 | **0.7.0** | 15/12/2026 | Filippo Mecca | Staffing |
-| **0.8.0** | 15/12/2026 | Filippo Mecca | definizione metodi e tecniche |
+| **0.8.0** | 15/12/2026 | Filippo Mecca | Definizione metodi e tecniche |
+| **0.9.0** | 15/12/2026 | Filippo Mecca | Garanzia della qualità del progetto|
 
 
 
@@ -253,13 +254,27 @@ In assenza di utilizzatori reali, il team simula scenari d'uso per verificare la
 
 Al termine di ciascun incremento vengono verificati i risultati ottenuti e la corretta integrazione con gli incrementi precedenti.
 ---
+## 9. Quality Assurance (Garanzia della qualità)
 
-## 9. Quality Assurance (Garanzia della Qualità)
+La garanzia della qualità viene perseguita durante l'intero processo di sviluppo, attraverso la verifica del rispetto degli standard e delle procedure definite nella sezione 4 e della conformità del software ai requisiti stabiliti.
 
-- **Revisione del codice:** Nessun codice o documento viene unito al branch principale senza Pull Request e Code Review formale da parte di un compagno di team.
-- **Qualità del Codice:** Rispetto rigoroso delle naming convention standard Java, commenti Javadoc e adozione dei principi di information hiding.
-- **Verifica e Test:** Esecuzione regolare dei test JUnit per garantire la stabilità della logica di business e la correttezza delle query sul database embedded.
+### Organizzazione
 
+Il membro incaricato del coordinamento delle attività di testing e qualità opera in collaborazione con gli altri componenti del team.
+
+Tutti i membri partecipano alle attività di verifica, adottando la revisione reciproca per garantire, per quanto possibile, la separazione tra sviluppo e controllo.
+
+### Procedure di garanzia della qualità
+
+- **Revisione del codice:** verifica delle modifiche mediante Pull Request e Code Review prima dell'integrazione nel branch principale.
+- **Revisione della documentazione:** verifica della correttezza, della completezza e della coerenza tra requisiti, diagrammi UML e implementazione.
+- **Analisi statica:** utilizzo di SonarLint, PMD e Stan4J per individuare potenziali problemi nel codice e valutarne la qualità e la struttura.
+- **Analisi dinamica:** esecuzione dei test di unità mediante JUnit 5, dei test di integrazione e delle verifiche funzionali.
+- **Azioni correttive:** risoluzione dei problemi individuati ed eventuali attività di refactoring, seguite da ulteriori verifiche.
+
+Al termine di ciascun incremento vengono valutati i risultati ottenuti e la conformità del software ai requisiti definiti.
+
+I risultati significativi delle attività di testing, analisi della qualità e refactoring vengono riportati nella relativa documentazione di progetto.
 ---
 
 ## 10. Resources (Risorse)
