@@ -15,6 +15,8 @@
 | **0.2.0** | 1/12/2026 | Filippo Mecca | Definizione del modello. Modificato da "modello ispirato ad Agile/Scrum" a "processo Iterativo-Incrementale" |
 | **0.3.0** | 11/12/2026 | Filippo Mecca | Struttura organizzativa del Team ispirata alla "Squadra Agile" |
 | **0.4.0** | 11/12/2026 | Filippo Mecca | Stesura delle linee guide e procedure da eseguire |
+| **0.5.0** | 15/12/2026 | Filippo Mecca | Definizione delle attività di gestione |
+
 
 
 
@@ -149,11 +151,14 @@ Al termine di ciascun incremento, il team verifica la correttezza, la completezz
 
 La documentazione definitiva viene revisionata collegialmente e consegnata secondo le modalità e le scadenze stabilite dal docente.
 
-## 5. Management Activities (Attività di Gestione)
+## 5. Management Activities (Attività di gestione)
 
-- **Incontri di Allineamento:** Briefing settimanali (online/in presenza) per la verifica dell'avanzamento dei lavori e la risoluzione di eventuali blocchi tecnici.
-- **Monitoraggio:** Ogni funzionalità, task o bug è associato a una Issue su GitHub e tracciato sulla Project Board.
-- **Verifica del Contributo:** Monitoraggio costante dei commit, dei branch e delle Pull Request su GitHub per garantire un apporto equo e verificabile da parte di tutti i membri.
+- **Incontri di allineamento:** incontri indicativamente settimanali, online o in presenza, per verificare lo stato di avanzamento, risolvere eventuali problematiche e pianificare le attività successive.
+- **Monitoraggio:** il Project Manager, in collaborazione con il team, verifica l'avanzamento delle attività e il raggiungimento delle milestone previste dal Project Plan.
+- **Tracciabilità:** le attività svolte e le modifiche apportate vengono documentate mediante messaggi di commit, Issues e Pull Request su GitHub.
+- **Verifica dei contributi:** monitoraggio dei contributi individuali per favorire una distribuzione equilibrata del lavoro.
+- **Obiettivi e priorità:** viene attribuita priorità al soddisfacimento dei requisiti obbligatori, al rispetto delle scadenze e alla qualità del software, considerando il tempo e le risorse disponibili.
+- **Azioni correttive:** in caso di ritardi significativi, il team valuta collegialmente la redistribuzione delle attività e l'eventuale aggiornamento della pianificazione.
 
 ---
 
