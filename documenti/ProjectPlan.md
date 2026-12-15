@@ -16,6 +16,7 @@
 | **0.3.0** | 11/12/2026 | Filippo Mecca | Struttura organizzativa del Team ispirata alla "Squadra Agile" |
 | **0.4.0** | 11/12/2026 | Filippo Mecca | Stesura delle linee guide e procedure da eseguire |
 | **0.5.0** | 15/12/2026 | Filippo Mecca | Definizione delle attività di gestione |
+| **0.6.0** | 15/12/2026 | Filippo Mecca | Definizione dei Rischi e misure di contenimento |
 
 
 
@@ -162,16 +163,21 @@ La documentazione definitiva viene revisionata collegialmente e consegnata secon
 
 ---
 
-## 6. Risks Potential (Analisi dei Rischi)
+## 6. Potential Risks (Rischi potenziali)
 
-| Rischio | Probabilità | Impatto | Strategia di Mitigazione |
-| :--- | :--- | :--- | :--- |
-| **Complessità delle relazioni incrociate (casi/prove/persone)** | Media | Alto | Modellazione accurata del Class Diagram e dello schema relazionale prima di avviare l'implementazione del codice. |
-| **Conflitti di merge su GitHub** | Media | Medio | Suddivisione netta del codice in package/moduli distinti e uso costante di feature branch e Pull Request. |
-| **Poco tempo dedicato alla modellazione UML** | Media | Alto | Pianificazione rigida: vincolare la prima fase di ogni iterazione alla progettazione strutturata su StarUML v5. |
-| **Problemi di compatibilità dell'ambiente Eclipse/Maven** | Bassa | Alto | Uso esclusivo di percorsi relativi, database H2 embedded e verifica periodica del workspace. |
-| **Sovrapposizione con altri esami universitari** | Media | Medio | Distribuzione anticipata del carico di lavoro su base settimanale con margini di sicurezza prima delle scadenze. |
+Durante lo sviluppo di *InvestigativeSystem* vengono identificati i potenziali rischi organizzativi, tecnici e progettuali, valutandone la probabilità di accadimento, l'impatto sul progetto e le relative misure di gestione.
 
+| Rischio | Probabilità | Impatto | Misure di gestione |
+|---|---|---|---|
+| Sottostima dei tempi di sviluppo | Alta | Alto | Verifica periodica dell'avanzamento, revisione delle priorità e redistribuzione delle attività. |
+| Requisiti incompleti o poco chiari | Media | Alto | Analisi collegiale dei requisiti, simulazione di scenari d'uso e riesame al termine degli incrementi. |
+| Problemi di integrazione tra componenti | Media | Alto | Definizione condivisa delle interfacce, integrazione progressiva e testing durante ciascun incremento. |
+| Indisponibilità temporanea di un membro | Media | Medio | Condivisione delle conoscenze e redistribuzione temporanea delle attività. |
+| Conflitti nella gestione delle versioni | Media | Medio | Utilizzo di branch dedicati, sincronizzazione del repository e revisione delle modifiche prima dell'integrazione. |
+| Incoerenza tra documentazione e implementazione | Media | Alto | Aggiornamento contestuale della documentazione e verifica al termine di ciascun incremento. |
+| Eccessiva complessità delle funzionalità | Media | Alto | Definizione delle priorità e valutazione delle funzionalità aggiuntive in relazione alle risorse disponibili. |
+
+I rischi vengono riesaminati durante gli incontri periodici del team e, qualora necessario, vengono adottate misure correttive e aggiornate le attività pianificate.
 ---
 
 ## 7. Staffing (Personale ed Allocazione Ore)
