@@ -18,6 +18,7 @@
 | **0.5.0** | 15/12/2026 | Filippo Mecca | Definizione delle attività di gestione |
 | **0.6.0** | 15/12/2026 | Filippo Mecca | Definizione dei Rischi e misure di contenimento |
 | **0.7.0** | 15/12/2026 | Filippo Mecca | Staffing |
+| **0.8.0** | 15/12/2026 | Filippo Mecca | definizione metodi e tecniche |
 
 
 
@@ -202,24 +203,55 @@ La distribuzione temporale delle attività e il relativo impegno in ore vengono 
 
 ---
 
-## 8. Methods and Techniques (Metodi e Tecniche)
+## 8. Methods and Techniques (Metodi e tecniche)
 
-- **Ingegneria dei Requisiti:** Specifica formale dei requisiti funzionali e non funzionali secondo lo standard **IEEE 830**, con scenari dettagliati per ogni caso d'uso primario.
-- **Modellazione UML (Model-Driven Engineering):** Progettazione orientata agli oggetti tramite **StarUML v5**:
-  - *Diagrammi strutturali:* Class Diagram (con generazione iniziale dello scheletro Java), Component e Package Diagram (per verificare l'assenza di dipendenze cicliche).
-  - *Diagrammi comportamentali:* Use Case Diagram, State Machine Diagram (ciclo di vita del Caso investigativo e transizioni di stato dei Reperti), Sequence Diagram e Activity Diagram per i flussi operativi.
-- **Design Pattern GOF Applicati:**
-  - **Observer Pattern:** Per la notifica automatica agli investigatori assegnati quando un nuovo reperto o referto scientifico viene associato al caso.
-  - **Factory Method Pattern:** Per istanziare in modo dinamico e flessibile le differenti tipologie di prove e analisi scientifiche (es. DNA, Balistica, Impronte).
-  - **State Pattern:** Per gestire in modo modulare gli stati di un caso investigativo (*Aperto*, *In Corso*, *Sospeso*, *Chiuso*), delegando i comportamenti a classi dedicate.
-- **Software Architecture:** Architettura desktop modulare basata sul pattern **Model-View-Controller (MVC)**:
-  - **View:** Interfaccia grafica dichiarativa definita in file **FXML** (tramite Scene Builder) e stilata con CSS.
-  - **Controller:** Classi Java per la gestione degli eventi utente, validazione preliminare dell'input e chiamata ai servizi di dominio.
-  - **Model:** Logica di business, entità (`CasoInvestigativo`, `Persona`, `Reperto`, `AnalisiScientifica`) e persistenza su database H2, disaccoppiata dalla grafica.
-- **Testing & Quality Assurance:**
-  - Unit Testing sistematico con **JUnit 5** per la logica di dominio e i casi limite.
-  - Misurazione della copertura del codice (*Code Coverage*) tramite strumenti dedicati.
+### Ingegneria dei requisiti
 
+I requisiti del sistema vengono individuati attraverso lo studio del dominio investigativo, la simulazione di scenari d'uso e il confronto tra i membri del team.
+
+Vengono definiti e documentati i requisiti funzionali e non funzionali, utilizzando i diagrammi dei casi d'uso per rappresentare le interazioni tra gli utilizzatori e il sistema.
+
+### Progettazione e modellazione
+
+La progettazione segue un approccio orientato agli oggetti, utilizzando la notazione UML e lo strumento StarUML v5.
+
+L'architettura del sistema viene descritta mediante almeno due viste architetturali e l'applicazione viene organizzata secondo il pattern Model-View-Controller (MVC).
+
+Vengono applicati i principi di information hiding e almeno due design pattern affrontati durante il corso, individuati durante la progettazione in funzione delle esigenze del sistema.
+
+Dal diagramma delle classi viene generata una prima versione del codice Java mediante StarUML.
+
+### Implementazione
+
+Per lo sviluppo vengono utilizzati:
+
+- **Ambiente di sviluppo:** Eclipse IDE.
+- **Linguaggio di programmazione:** Java.
+- **Interfaccia grafica:** JavaFX e FXML, con Scene Builder.
+- **Gestione della persistenza:** database embedded H2.
+- **Gestione delle dipendenze:** Apache Maven mediante il file `pom.xml`.
+- **Logging:** Log4j.
+- **Testing:** JUnit 5.
+
+L'implementazione avviene progressivamente secondo gli incrementi funzionali definiti nella sezione 2.
+
+### Gestione della configurazione e della documentazione
+
+Il controllo delle versioni e la gestione delle modifiche avvengono mediante Git e GitHub, secondo le procedure definite nella sezione 4.
+
+La documentazione tecnica viene prodotta progressivamente e aggiornata in funzione delle modifiche ai requisiti, alla progettazione e all'implementazione.
+
+### Integrazione e testing
+
+Per ciascun incremento vengono verificati e integrati progressivamente i componenti della logica applicativa e della persistenza, ai quali viene successivamente integrata l'interfaccia grafica. Viene quindi verificato il funzionamento complessivo delle funzionalità realizzate.
+
+Il testing viene svolto sui computer dei membri del team, utilizzando JUnit 5 per i test di unità e un database di prova contenente esclusivamente dati fittizi.
+
+Vengono inoltre effettuati test di integrazione e verifiche funzionali per controllare il corretto funzionamento complessivo del sistema.
+
+In assenza di utilizzatori reali, il team simula scenari d'uso per verificare la conformità del software ai requisiti definiti, adottando una procedura di accettazione interna.
+
+Al termine di ciascun incremento vengono verificati i risultati ottenuti e la corretta integrazione con gli incrementi precedenti.
 ---
 
 ## 9. Quality Assurance (Garanzia della Qualità)
