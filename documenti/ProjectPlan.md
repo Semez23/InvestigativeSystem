@@ -23,6 +23,7 @@
 | **0.10.0** | 15/12/2026 | Filippo Mecca | Definizione delle risorse | 
 | **0.11.0** | 29/12/2026 | Filippo Mecca | Definizione delle tempistiche | 
 | **0.12.0** | 29/12/2026 | Filippo Mecca | Gestione delle modifiche |
+| **0.13.0** | 29/12/2026 | Filippo Mecca | Modalità di consegna |
 
 
 
@@ -367,10 +368,10 @@ Le modifiche significative saranno tracciate mediante GitHub Issues, mentre gli 
 
 ## 13. Delivery (Consegna e Deployment)
 
-- **Tempistiche obbligatorie:**
-  - **Project Plan:** Consegnato almeno 1 mese prima dell'esame mediante apertura di una Issue su GitHub assegnata al Prof. Gargantini.
-  - **Progetto e Documentazione Finale:** Completati e caricati su GitHub almeno 5 giorni prima della presentazione orale.
-- **Struttura del Repository:**
-  - `/documenti`: Relazione finale in PDF, diagrammi UML StarUML (`.mdj`).
-  - `/codice`: Progetti Eclipse / Maven modulari (`INV_core`, `INV_forensics`, `INV_db`, `INV_gui`), completi di file `.project`, `pom.xml`, sorgenti `src/` e test `src/test/`.
-- **Modalità di Presentazione:** Demo dal vivo dell'applicativo in esecuzione da Eclipse e presentazione tramite slide basate sul template ufficiale del corso.
+Il **Progetto** verrà consegnato **almeno 1 mese prima** dell'esame mediante apertura di una Issue su GitHub. inoltre il software e la relativa documentazione finale, verrano completati e caricati su GitHub almeno 5 giorni prima della presentazione orale.
+
+**Materiali di consegna**:
+  - **documenti**: Relazione finale in PDF, diagrammi UML StarUML.
+  - **codice**: Progetti Eclipse / Maven, completi di file, sorgenti e test.
+
+**Modalità di Presentazione:** Testing dell'app dal vivo dell'applicativo in esecuzione da Eclipse e presentazione tramite slide basate sul template ufficiale del corso.
