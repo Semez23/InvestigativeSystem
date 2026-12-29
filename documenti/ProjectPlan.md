@@ -22,6 +22,7 @@
 | **0.9.0** | 15/12/2026 | Filippo Mecca | Garanzia della qualità del progetto |
 | **0.10.0** | 15/12/2026 | Filippo Mecca | Definizione delle risorse | 
 | **0.11.0** | 29/12/2026 | Filippo Mecca | Definizione delle tempistiche | 
+| **0.12.0** | 29/12/2026 | Filippo Mecca | Gestione delle modifiche |
 
 
 
@@ -350,12 +351,19 @@ Le stime e la pianificazione potranno essere aggiornate in funzione delle necess
 
 ---
 
-## 12. Changes (Gestione delle Modifiche)
+## 12. Changes (Gestione delle modifiche)
 
-- Qualsiasi modifica ai requisiti o all'architettura concordata durante lo sviluppo verrà formalizzata aggiornando la documentazione.
-- Le modifiche verranno tracciate aprendo una Issue dedicata su GitHub e gestite tramite branch e Pull Request dedicate.
+Durante lo sviluppo del progetto, eventuali modifiche ai requisiti, alla progettazione, all'architettura o alla pianificazione saranno discusse e valutate collegialmente dal team.
 
----
+Le modifiche significative saranno gestite secondo la seguente procedura:
+
+1. Proposta della modifica e relativa motivazione.
+2. Valutazione dell'impatto sui requisiti, sulla progettazione, sull'implementazione e sulle tempistiche.
+3. Approvazione, rifiuto o rinvio della modifica da parte del team.
+4. Implementazione delle modifiche approvate mediante branch dedicati e successiva integrazione tramite Pull Request e Code Review.
+5. Aggiornamento del codice, dei diagrammi UML, della documentazione e del Project Plan, ove necessario.
+
+Le modifiche significative saranno tracciate mediante GitHub Issues, mentre gli interventi ordinari saranno documentati attraverso i messaggi di commit e le Pull Request.
 
 ## 13. Delivery (Consegna e Deployment)
 
