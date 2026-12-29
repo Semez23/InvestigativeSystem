@@ -371,7 +371,7 @@ Le modifiche significative saranno tracciate mediante GitHub Issues, mentre gli 
 Il **Progetto** verrà consegnato **almeno 1 mese prima** dell'esame mediante apertura di una Issue su GitHub. inoltre il software e la relativa documentazione finale, verrano completati e caricati su GitHub almeno 5 giorni prima della presentazione orale.
 
 **Materiali di consegna**:
-  - **documenti**: Relazione finale in PDF, diagrammi UML StarUML.
+  - **documenti**: Relazione finale in PDF, progetto StarUML e diagrammi UML, il file README.md con istruzioni per avviare il software.
   - **codice**: Progetti Eclipse / Maven, completi di file, sorgenti e test.
 
 **Modalità di Presentazione:** Testing dell'app dal vivo dell'applicativo in esecuzione da Eclipse e presentazione tramite slide basate sul template ufficiale del corso.
