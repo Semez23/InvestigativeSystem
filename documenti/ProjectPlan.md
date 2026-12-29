@@ -21,6 +21,7 @@
 | **0.8.0** | 15/12/2026 | Filippo Mecca | Definizione metodi e tecniche |
 | **0.9.0** | 15/12/2026 | Filippo Mecca | Garanzia della qualità del progetto |
 | **0.10.0** | 15/12/2026 | Filippo Mecca | Definizione delle risorse | 
+| **0.11.0** | 29/12/2026 | Filippo Mecca | Definizione delle tempistiche | 
 
 
 
@@ -305,17 +306,47 @@ I quattro membri del team partecipano alle attività previste durante l'intera d
 La disponibilità e la corretta configurazione degli strumenti necessari vengono verificate durante la fase preliminare e, ove necessario, prima dell'inizio delle attività dei singoli incrementi.
 ---
 
-## 11. Budget and Schedule (Tempistiche e Pianificazione)
+## 11. Budget and Schedule (Budget e pianificazione temporale)
 
-| Periodo | Attività Principali |
-| :--- | :--- |
-| **Settimana 1-2** | Definizione Requisiti, stesura del Project Plan e invio Issue di approvazione su GitHub. |
-| **Settimana 3-4** | Creazione diagrammi UML su StarUML (Use Case, Class, State Machine, Sequence, Activity). |
-| **Settimana 5-6** | Setup Eclipse/Maven, generazione scheletro classi, implementazione database H2 (`INV_db`). |
-| **Settimana 7-8** | Sviluppo completo della Business Logic (`INV_core` e `INV_forensics`) e applicazione dei Design Pattern. |
-| **Settimana 9** | Progettazione viste FXML e implementazione dei Controller JavaFX (`INV_gui`). |
-| **Settimana 10** | Scrittura test JUnit, analisi metriche e attività di refactoring. |
-| **Settimana 11** | Finalizzazione della Relazione Unica in PDF, verifica del repository e preparazione demo. |
+### Budget
+
+Non sono previsti costi economici aggiuntivi per la realizzazione del progetto, in quanto saranno utilizzati dispositivi personali e strumenti software gratuiti.
+
+Si prevede un impegno complessivo di 160 ore di lavoro, corrispondenti a circa 40 ore per ciascun membro del team, così ripartite:
+
+- **Analisi dei requisiti e progettazione (esclusa la modellazione UML):** 54 ore (33,75%).
+- **Modellazione UML:** 58 ore (36,25%).
+- **Implementazione, testing, gestione del progetto e altre attività:** 48 ore (30%).
+
+Complessivamente, il 70% delle ore previste sarà dedicato alla specifica dei requisiti, alla modellazione e alla progettazione del sistema.
+
+### Pacchetti di lavoro e pianificazione temporale
+
+La pianificazione è articolata in scadenze settimanali, coerentemente con il modello di processo iterativo-incrementale adottato.
+
+| Periodo | Attività previste | Requisiti e progettazione (escluso UML) | UML | Altre attività | Totale | Milestone |
+|---|---|---:|---:|---:|---:|---|
+| 28/12 – 03/01 | Completamento del Project Plan, analisi generale dei requisiti, diagramma dei casi d'uso e predisposizione dell'ambiente di sviluppo. | 14 h | 10 h | 4 h | 28 h | — |
+| 04/01 – 10/01 | Progettazione generale, modellazione UML, definizione dell'architettura, individuazione dei design pattern, generazione iniziale del codice e configurazione del progetto Maven. | 10 h | 14 h | 4 h | 28 h | M1 |
+| 11/01 – 17/01 | Incremento 1: analisi, modellazione, implementazione e testing della gestione dei casi investigativi e delle persone coinvolte. | 10 h | 12 h | 8 h | 30 h | M2 |
+| 18/01 – 24/01 | Incremento 2: analisi, modellazione, implementazione e testing della gestione dei reperti, della catena di custodia e delle analisi scientifiche. | 10 h | 12 h | 8 h | 30 h | M3 |
+| 25/01 – 31/01 | Incremento 3: analisi, modellazione, implementazione e testing delle ipotesi investigative e dei collegamenti trasversali. | 10 h | 10 h | 8 h | 28 h | M4 |
+| 01/02 – 07/02 | Testing complessivo, analisi della qualità del codice, eventuale refactoring, revisione finale della documentazione e preparazione della consegna. | 0 h | 0 h | 16 h | 16 h | M5 |
+| **Totale** | | **54 h** | **58 h** | **48 h** | **160 h** | |
+
+### Percorso critico
+
+Considerando le dipendenze tra le fasi e gli incrementi, si individua preliminarmente la seguente sequenza critica:
+
+Fase preliminare → Incremento 1 → Incremento 2 → Incremento 3 → Fase conclusiva.
+
+Un eventuale ritardo nel completamento di una fase potrebbe influire sulle tempistiche delle attività successive.
+
+### Monitoraggio del budget e delle scadenze
+
+Durante gli incontri settimanali il team verificherà l'avanzamento delle attività, l'impegno sostenuto e il rispetto delle scadenze.
+
+Le stime e la pianificazione potranno essere aggiornate in funzione delle necessità emerse durante lo sviluppo, garantendo il rispetto delle scadenze di consegna stabilite dai docenti.
 
 ---
 
